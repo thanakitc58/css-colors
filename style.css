@@ -1,1 +1,62 @@
 /* Start coding here */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    min-height: 100vh;
+    background: linear-gradient(
+      to top right,
+      hsl(0, 100%, 70%),
+      hsl(240, 100%, 70%)
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+      Ubuntu, Cantarell, sans-serif;
+  }
+  
+  section {
+    width: 100%;
+    max-width: 800px;
+    padding: 2rem;
+  }
+  
+  article {
+    background: hsla(0, 50%, 100%, 0.5);
+    border: 1px solid rgba(139, 69, 139, 0.3);
+    border-radius: 4px;
+    padding: 3rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  header span {
+    font-size: 1.5rem;
+    color: hsl(240, 100%, 50%);
+  }
+  
+  h1 {
+    font-size: 2rem;
+    color: hsl(240, 50%, 20%);
+    text-align: center;
+    font-weight: 600;
+  }
+  
+  p {
+    color: hsl(240, 50%, 20%);
+    line-height: 1.6;
+    text-align: justify;
+    font-size: 1rem;
+  }
+  
