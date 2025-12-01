@@ -1,1 +1,71 @@
-/* Start coding here */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to top right, hsl(0, 100%, 70%), hsl(240, 100%, 70%));
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+article {
+  background-color: hsla(0, 50%, 100%, 0.5);
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 600px;
+  width: 100%;
+  border: 1px solid rgba(138, 43, 226, 0.3);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: hsl(240, 50%, 20%);
+  font-size: 2rem;
+  font-weight: 600;
+  position: relative;
+  display: inline-block;
+  padding: 0 40px;
+}
+
+h1::before,
+h1::after {
+  content: "👾";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: hsl(240, 60%, 50%);
+  font-size: 1.5rem;
+}
+
+h1::before {
+  left: 0;
+}
+
+h1::after {
+  right: 0;
+}
+
+p {
+  color: hsl(240, 50%, 20%);
+  line-height: 1.6;
+  text-align: justify;
+  font-size: 1rem;
+}
